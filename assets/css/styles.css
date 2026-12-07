@@ -1,10 +1,10 @@
 /* WRKS Americas concept: dark, editorial, restrained.
    Type: Gotham and Montserrat, the families used on wrks.design.
    The short blue rule comes from the bar under the WRKS logo. */
-@font-face { font-family: "Gotham"; src: url("fonts/Gotham-Thin.otf") format("opentype"); font-weight: 100; font-display: swap; }
-@font-face { font-family: "Gotham"; src: url("fonts/Gotham-Light.otf") format("opentype"); font-weight: 300; font-display: swap; }
-@font-face { font-family: "Gotham"; src: url("fonts/Gotham-Bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "Gotham"; src: url("fonts/Gotham-Black.otf") format("opentype"); font-weight: 900; font-display: swap; }
+@font-face { font-family: "Gotham"; src: url("../fonts/Gotham-Thin.otf") format("opentype"); font-weight: 100; font-display: swap; }
+@font-face { font-family: "Gotham"; src: url("../fonts/Gotham-Light.otf") format("opentype"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Gotham"; src: url("../fonts/Gotham-Bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Gotham"; src: url("../fonts/Gotham-Black.otf") format("opentype"); font-weight: 900; font-display: swap; }
 
 :root {
   --obsidian: #0c0d10;

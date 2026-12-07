@@ -35,7 +35,7 @@ const PHONE = "908-489-7323";
 const PHONE_LINK = "tel:+19084897323";
 // Each home version links its own sections; other pages link to the main home.
 const PAGE = location.pathname.split("/").pop() || "index.html";
-const HOME = /^index(-v\d)?\.html$/.test(PAGE) ? PAGE : "index.html";
+const HOME = "index.html";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 

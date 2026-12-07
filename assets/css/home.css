@@ -1,4 +1,4 @@
-/* Home V3 "Monolith": cinematic dark. Uses the tokens and type in styles.css. */
+/* Home "Monolith": cinematic dark. Uses the tokens and type in styles.css. */
 
 /* Triptych hero */
 .v3-hero { position: relative; height: 100svh; min-height: 620px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; background: #000; overflow: hidden; }
