@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shades | WRKS Americas</title>
+<meta name="description" content="Design concept: browse sunscreen, blackout, performance and design fabrics, and request samples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/Gotham-Light.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="fonts/Gotham-Thin.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="styles.css?v=11">
+<link rel="stylesheet" href="home-v3.css?v=23">
+</head>
+<body class="v3">
+<main id="main">
+  <section class="v3-chapter v3-page-hero" aria-label="Shades">
+    <img src="https://wrks.design/images/Group-648.webp" alt="Lounge with full-height roller shades" fetchpriority="high" style="object-position:75% center">
+    <div class="v3-chapter-top"><span class="v3-numeral">01</span></div>
+    <div class="v3-chapter-foot">
+      <h1>Shades</h1>
+      <div class="v3-chapter-aside"><a class="arrow-link" href="#catalog">Products</a></div>
+    </div>
+  </section>
+
+  <div class="catalog" id="catalog">
+    <aside class="filters" aria-label="Filter materials">
+      <div class="search">
+        <label class="eyebrow filter-label" for="q">Search</label>
+        <input id="q" type="search" placeholder="Linen, Galatea…">
+      </div>
+      <div class="filter-coll">
+        <span class="eyebrow filter-label">Collection</span>
+        <div class="coll-list" id="colls" role="group" aria-label="Collection"></div>
+      </div>
+      <div class="tone-box" id="tone-box">
+        <span class="eyebrow filter-label">Tone</span>
+        <div class="tones" id="tones" role="group" aria-label="Tone"></div>
+      </div>
+      <span class="count" id="count" role="status"></span>
+    </aside>
+    <div id="results"></div>
+  </div>
+
+  <section class="tech on-dark">
+    <div class="tech-copy">
+      <span class="rule" style="margin:0"></span>
+      <h2 class="caps title">eFLEX Technology</h2>
+      <p class="muted-dark">Cationic polyester has been chemically modified to possess a permanent cationic, or positive, charge. Although the concept of cationic treated has been available for many years, this innovative technology has continued to grow in popularity among companies exploring ways to reduce water, energy and chemical consumption in the development of their products.</p>
+      <button class="btn btn-white" type="button" data-open="samples">Contact us for free samples</button>
+    </div>
+    <img src="https://wrks.design/images/WhatsApp-Image-2023-02-08-at-10.49-1.jpg" alt="Water droplets resting on a woven technical fabric" loading="lazy">
+  </section>
+</main>
+
+<dialog class="detail" id="detail" aria-labelledby="detail-name"><div id="detail-content"></div></dialog>
+
+<script src="app.js?v=16"></script>
+<script src="shades-data.js?v=12"></script>
+<script src="catalog.js?v=4"></script>
+</body>
+</html>

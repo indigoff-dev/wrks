@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flooring | WRKS Americas</title>
+<meta name="description" content="Design concept: Ashville, Stryn and Rug flooring, with free samples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/Gotham-Light.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="fonts/Gotham-Thin.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="styles.css?v=11">
+<link rel="stylesheet" href="home-v3.css?v=23">
+</head>
+<body class="v3">
+<main id="main">
+  <section class="v3-chapter v3-page-hero" aria-label="Flooring">
+    <img src="https://wrks.design/images/10_Carjen-Oak-TaupenSet-32_1-3.webp" alt="" fetchpriority="high" style="object-position:center">
+    <div class="v3-chapter-top"><span class="v3-numeral">05</span></div>
+    <div class="v3-chapter-foot">
+      <h1>Flooring</h1>
+      <div class="v3-chapter-aside"><a class="arrow-link" href="#catalog">Products</a></div>
+    </div>
+  </section>
+
+  <div class="catalog" id="catalog">
+    <aside class="filters" aria-label="Filter materials">
+      <div class="search">
+        <label class="eyebrow filter-label" for="q">Search</label>
+        <input id="q" type="search" placeholder="Oak, Walnut…">
+      </div>
+      <div class="filter-coll">
+        <span class="eyebrow filter-label">Collection</span>
+        <div class="coll-list" id="colls" role="group" aria-label="Collection"></div>
+      </div>
+      <span class="count" id="count" role="status"></span>
+    </aside>
+    <div id="results"></div>
+  </div>
+
+  <section class="v3-cta">
+    <span class="rule" style="margin:0;background:#fff"></span>
+    <h2>Contact us for free samples</h2>
+    <a class="tel" href="tel:+19084897323">908-489-7323</a>
+    <button class="btn btn-white" type="button" data-open="samples">Contact us for free samples</button>
+  </section>
+</main>
+
+<dialog class="detail" id="detail" aria-labelledby="detail-name"><div id="detail-content"></div></dialog>
+
+<script src="app.js?v=16"></script>
+<script src="flooring-data.js?v=1"></script>
+<script src="catalog.js?v=4"></script>
+</body>
+</html>
