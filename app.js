@@ -114,7 +114,7 @@ function renderChrome() {
         </div>
       </div>
       <div class="footer-bottom">
-        <p class="footnote">Design concept for review. This is not the official WRKS website, and nothing entered here is sent. Alternative homes: <a href="index-v1.html">V1</a> · <a href="index-v2.html">V2</a></p>
+        <p class="footnote">Design concept for review. This is not the official WRKS website, and nothing entered here is sent.</p>
       </div>
     </footer>
 
